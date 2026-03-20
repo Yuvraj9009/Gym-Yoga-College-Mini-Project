@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym & Yoga Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Smooth scrolling for anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Gym & Yoga Guide</a>
+            <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" onclick="setActive(this)">Home</a></li>
+                <li><a href="#about" onclick="setActive(this)">About</a></li>
+                <li><a href="#gym" onclick="setActive(this)">Gym Exercises</a></li>
+                <li><a href="#yoga" onclick="setActive(this)">Yoga</a></li>
+                <li><a href="#diet" onclick="setActive(this)">Diet Plan</a></li>
+                <li><a href="#contact" onclick="setActive(this)">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <div id="home">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Welcome to Gym & Yoga Guide</h1>
+            <p>Your one-stop destination for fitness, healthy lifestyle, and wellness. Learn how to stay fit with proper
+                exercises, yoga poses, and a balanced diet.</p>
+            <a href="#about" class="btn">Learn More About Us</a>
+        </section>
+
+        <!-- Focus Areas -->
+        <section class="section">
+            <h2 class="section-title">Our Focus Areas</h2>
+            <div class="cards-container">
+                <a href="#gym" style="text-decoration: none; color: inherit;" onclick="setActiveNav('gym')">
+                    <div class="card">
+                        <img src="images/gym_card_1773900874099.png" alt="Gym">
+                        <div class="card-content">
+                            <h3 class="card-title">Gym Exercises</h3>
+                            <p class="card-text">Explore various exercises with and without equipment to build muscle and
+                                strength.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#yoga" style="text-decoration: none; color: inherit;" onclick="setActiveNav('yoga')">
+                    <div class="card">
+                        <img src="images/yoga_card_1773900892062.png" alt="Yoga">
+                        <div class="card-content">
+                            <h3 class="card-title">Yoga Poses</h3>
+                            <p class="card-text">Find balance and flexibility with our calm and clean guide to essential
+                                yoga poses.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#diet" style="text-decoration: none; color: inherit;" onclick="setActiveNav('diet')">
+                    <div class="card">
+                        <img src="images/diet_card_1773900909360.png" alt="Diet">
+                        <div class="card-content">
+                            <h3 class="card-title">Diet & Health</h3>
+                            <p class="card-text">Get simple and effective health tips and diet plans specially curated for
+                                beginners.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About the Project</h2>
+
+        <p class="content-text"><strong>Why Exercise and Yoga?</strong><br>
+            In today's fast-paced world, physical fitness and mental health are crucial. Exercise helps in building
+            muscle, burning fat, and improving physical endurance. Yoga, on the other hand, promotes mental calmness,
+            flexibility, and overall well-being. Combining both ensures a healthy and balanced life.</p>
+
+        <p class="content-text"><strong>Problem in the Current System</strong><br>
+            With thousands of websites, videos, and articles available online, beginners often feel lost. The
+            information is scattered, unorganized, and sometimes too advanced to understand. Many students and
+            individuals do not know where to start their fitness journey effectively without a trainer.</p>
+
+        <p class="content-text"><strong>Our Proposed System</strong><br>
+            This platform, "Exercise and Yoga Guidance Website," acts as a simple, organized, and guided platform. It
+            bridges the gap by providing clear, step-by-step instructions for gym exercises, peaceful yoga poses, and a
+            beginner-friendly diet plan all in one place. It is thoroughly designed for those who need a clean,
+            structured guide to starting out their fitness routines easily.</p>
+    </section>
+
+    <!-- Gym Exercises Section -->
+    <section id="gym" class="section gym-section" style="max-width: 100%; padding: 50px 0;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+            <h2 class="section-title">Gym Exercises</h2>
+
+            <div style="text-align: center; margin-bottom: 30px;">
+                <input type="text" id="exerciseSearch" placeholder="Search exercises..."
+                    style="padding: 10px; width: 100%; max-width: 400px; border-radius: 5px; border: 1px solid #ccc; font-size: 1rem;">
+            </div>
+
+            <div class="gym-category">
+                <h2>Without Equipment</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="images/pushups_ex_1773900926168.png" alt="Push-ups">
+                        <div class="card-content">
+                            <h3 class="card-title">Push-ups</h3>
+                            <p class="card-text"><strong>Technique:</strong> Place hands shoulder-width apart. Lower your
+                                body until chest touches the floor, then push back up. Keep your back straight.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/squats_ex_1773900941756.png" alt="Squats">
+                        <div class="card-content">
+                            <h3 class="card-title">Bodyweight Squats</h3>
+                            <p class="card-text"><strong>Technique:</strong> Stand with feet shoulder-width apart. Lower
+                                your hips as if sitting in a chair, keeping your chest up. Push through heels to return to
+                                start.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/plank_ex_1773900958178.png" alt="Plank">
+                        <div class="card-content">
+                            <h3 class="card-title">Plank</h3>
+                            <p class="card-text"><strong>Technique:</strong> Rest your forearms on the floor. Keep your body
+                                straight from head to heels. Engage your core and hold the position.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gym-category">
+                <h2>With Equipment</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <img src="images/benchpress_ex_1773900975339.png" alt="Bench Press">
+                        <div class="card-content">
+                            <h3 class="card-title">Bench Press</h3>
+                            <p class="card-text"><strong>Technique:</strong> Lie back on a flat bench. Grip the bar slightly
+                                wider than shoulder-width. Lower the bar to your chest, then press it back up.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/dumbbell_ex_1773900995934.png" alt="Dumbbell Curl">
+                        <div class="card-content">
+                            <h3 class="card-title">Dumbbell Curl</h3>
+                            <p class="card-text"><strong>Technique:</strong> Stand holding a dumbbell in each hand. Keep
+                                elbows close to your torso. Curl the weights while contracting your biceps.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="images/deadlift_ex_1773901013470.png" alt="Deadlift">
+                        <div class="card-content">
+                            <h3 class="card-title">Deadlift</h3>
+                            <p class="card-text"><strong>Technique:</strong> Stand with mid-foot under the barbell. Bend
+                                over and grab the bar. Keep back straight, lift chest, and stand up with the weight.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yoga Section -->
+    <section id="yoga" class="section yoga-section" style="max-width: 100%; padding: 50px 0;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+            <h2 class="section-title">Yoga Poses for Peace & Wellness</h2>
+
+            <div class="cards-container">
+                <div class="card">
+                    <img src="images/tree_pose_ex_1773901032654.png" alt="Tree Pose">
+                    <div class="card-content">
+                        <h3 class="card-title">Tree Pose (Vrksasana)</h3>
+                        <p class="card-text"><strong>Benefits:</strong> Improves balance, strengthens thighs, calves, and
+                            ankles.</p>
+                        <p class="card-text"><strong>Steps:</strong> Stand tall. Place your right foot high up on your left
+                            thigh. Bring your hands together in front of your chest. Hold and breathe deeply.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/cobra_pose_ex_1773901050660.png" alt="Cobra Pose">
+                    <div class="card-content">
+                        <h3 class="card-title">Cobra Pose (Bhujangasana)</h3>
+                        <p class="card-text"><strong>Benefits:</strong> Stretches the chest, strengthens the spine, and
+                            relieves stress.</p>
+                        <p class="card-text"><strong>Steps:</strong> Lie on your stomach. Place hands under shoulders.
+                            Inhale and slowly lift your chest off the floor, keeping elbows slightly bent.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/childs_pose_ex_1773901069639.png" alt="Child's Pose">
+                    <div class="card-content">
+                        <h3 class="card-title">Child’s Pose (Balasana)</h3>
+                        <p class="card-text"><strong>Benefits:</strong> Gently stretches hips and thighs, calms the brain,
+                            and helps relieve fatigue.</p>
+                        <p class="card-text"><strong>Steps:</strong> Kneel on the floor. Sit on your heels and bend forward,
+                            stretching arms out in front of you. Rest your forehead on the floor.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/lotus_pose_ex_1773901086017.png" alt="Lotus Pose">
+                    <div class="card-content">
+                        <h3 class="card-title">Lotus Pose (Padmasana)</h3>
+                        <p class="card-text"><strong>Benefits:</strong> Opens the hips, stretches the ankles, and calms the
+                            mind.</p>
+                        <p class="card-text"><strong>Steps:</strong> Sit with legs extended. Bend right knee and place right
+                            foot on left thigh. Repeat with the left leg. Keep spine straight.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diet Plan Section -->
+    <section id="diet" class="section">
+        <h2 class="section-title">Health Tips & Diet Plan</h2>
+
+        <div style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 30px;">
+            <h3>Simple Diet Tips</h3>
+            <p class="content-text">Having a good diet is just as important as working out. Here are some simple
+                guidelines:</p>
+            <ul class="list-items">
+                <li><strong>Protein Foods:</strong> Include chicken breast, eggs, fish, paneer, tofu, and lentils in
+                    your diet. Protein is essential for muscle repair.</li>
+                <li><strong>Hydration:</strong> Drink at least 3-4 liters of water every day. Staying hydrated keeps
+                    your energy levels up.</li>
+                <li><strong>Balanced Diet:</strong> Do not just focus on one macronutrient. Eat complex carbohydrates
+                    (like brown rice, oats), healthy fats (nuts, avocados), and plenty of vegetables.</li>
+                <li><strong>Avoid Sugar:</strong> Reduce intake of processed foods and added sugars.</li>
+            </ul>
+        </div>
+
+        <div style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            <h3>Health Tips for Beginners</h3>
+            <ul class="list-items">
+                <li>Start slow. Don't push your body too hard on the first day.</li>
+                <li>Always perform a 10-minute warm-up before any workout.</li>
+                <li>Consistency is more important than intensity. Try to work out 3-4 times a week regularly.</li>
+                <li>Get at least 7-8 hours of sleep. Muscles recover while you rest.</li>
+                <li>Listen to your body. If you feel sharp pain, stop the exercise immediately.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact-container">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                    <div class="error-message" id="nameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email address">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                    <div class="error-message" id="messageError"></div>
+                </div>
+
+                <button type="submit" class="btn"
+                    style="width: 100%; border: none; cursor: pointer; font-size: 1.1rem;">Submit Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Created by Yuvraj Singh and Sumit Gupta</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function setActive(element) {
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+            });
+            element.classList.add('active');
+        }
+        
+        function setActiveNav(id) {
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === '#' + id) {
+                    link.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
